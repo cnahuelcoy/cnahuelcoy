@@ -29,30 +29,6 @@
 </p>
 
 <!-- ======================================== -->
-<!--         LANGUAGES & TECHNOLOGIES         -->
-<!-- ======================================== -->
-
-<p align="left">
-  <img src="assets/title-technologies.svg" alt="Languages & Technologies" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" />
-</p>
-
-<!-- ======================================== -->
-<!--           CURRENTLY LEARNING             -->
-<!-- ======================================== -->
-
-<p align="left">
-  <img src="assets/title-learning.svg" alt="Currently Learning" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,fastapi,postgres,docker&theme=dark" alt="Currently Learning" />
-</p>
-
-<!-- ======================================== -->
 <!--             GITHUB ACTIVITY              -->
 <!-- ======================================== -->
 
